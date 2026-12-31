@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: radial-gradient(circle, #51172f, #100710 80%);
+  color: #fff;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 25px 14px;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.envelope {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+}
+
+.envelope-front {
+  background: linear-gradient(145deg, #f9c4d6, #c94e80);
+  color: #72203f;
+  padding: 55px 20px;
+  border-radius: 12px;
+  border: 3px solid #ffe3ec;
+  box-shadow: 0 0 35px #ff70ad66;
+  transition: .8s;
+}
+
+.envelope-front button {
+  background: #fff0f5;
+  color: #a52c60;
+}
+
+.heart {
+  font-size: 65px;
+  animation: heartbeat 1.2s infinite;
+}
+
+.letter {
+  display: none;
+  background: #fff4e8;
+  color: #63354a;
+  border: 5px double #d99aaf;
+  border-radius: 12px;
+  padding: 22px 18px;
+  box-shadow: 0 0 35px #ff8ab5;
+  text-align: right;
+  line-height: 2.1;
+}
+
+.letter h2 {
+  text-align: center;
+  color: #b52f67;
+}
+
+.message {
+  font-size: 16px;
+  white-space: normal;
+}
+
+.message p {
+  margin-bottom: 19px;
+}
+
+.music {
+  text-align: center;
+  margin: 20px 0;
+  color: #b52f67;
+  font-weight: bold;
+}
+
+audio {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.gift-text {
+  text-align: center;
+  color: #b52f67;
+  margin-top: 25px;
+}
+
+button {
+  border: none;
+  background: linear-gradient(135deg, #f5a6c2, #c53e78);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin: 15px auto;
+  cursor: pointer;
+  box-shadow: 0 4px 18px #ff6da455;
+}
+
+#page2 h1 {
+  color: #ffbad6;
+  text-shadow: 0 0 15px #ff4d9b;
+}
+
+.subtitle {
+  color: #f6c9d9;
+}
+
+.bouquet {
+  position: relative;
+  width: 300px;
+  height: 370px;
+  margin: 30px auto;
+}
+
+.flower {
+  position: absolute;
+  font-size: 58px;
+  opacity: 0;
+  transform: scale(0);
+  filter: drop-shadow(0 0 12px #ff8bbd);
+  animation: bloom 1.2s ease-out forwards;
+}
+
+.f1 { top: 15px; left: 110px; animation-delay: .5s; }
+.f2 { top: 65px; left: 35px; animation-delay: 1.3s; }
+.f3 { top: 65px; right: 35px; animation-delay: 2.1s; }
+.f4 { top: 125px; left: 75px; animation-delay: 2.9s; }
+.f5 { top: 125px; right: 75px; animation-delay: 3.7s; }
+
+.leaves {
+  position: absolute;
+  top: 180px;
+  width: 100%;
+  font-size: 48px;
+  animation: sway 3s ease-in-out infinite;
+}
+
+.wrap {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 95px;
+  filter: drop-shadow(0 0 15px #ff8bbd);
+  animation: bloom 1.5s 4s both;
+}
+
+.final-love {
+  font-size: 21px;
+  color: #ffc4dc;
+  text-shadow: 0 0 12px #ff5ca5;
+}
+
+@keyframes bloom {
+  from { opacity: 0; transform: scale(0) translateY(40px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@media (max-width: 400px) {
+  .message { font-size: 14px; }
+  .bouquet { transform: scale(.9); }
+}
